@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+:root {
+    /*MAIN*/
+    --color-background: #0C0B0C;
+    --color-sidebar: #111011;
+    --color-border: #2B282B;
+    /*MAIN-ACCENTS*/
+    --color-primary: #4A1C21;
+    --color-secondary: #8C2D36;
+    --color-bright: #C4454D;
+
+    /*TEXT*/
+    --color-text-primary: #F2F0ED;
+    --color-text-secondary: #98999e;
+    --color-text-muted: #707175;
+}

@@ -6,15 +6,15 @@ type AppLayoutProps = {
     children: ReactNode
 }
 
-
 function AppLayout({children}: AppLayoutProps) {
     return (
-
-        <div>
+        <div className="app-layout">
             <Sidebar/>
-            <main>
+            <main className="main-area">
                 <Topbar/>
-                <section>{children}</section>
+                <section className="main-content">
+                    {children}
+                </section>
             </main>
         </div>)
 }

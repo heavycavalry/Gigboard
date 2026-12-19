@@ -1,6 +1,7 @@
 function Topbar() {
     return (
-        <header>
+        <header className="topbar">
+            Topbar
         </header>
     )
 }
